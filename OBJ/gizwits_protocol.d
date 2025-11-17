@@ -1,0 +1,12 @@
+..\obj\gizwits_protocol.o: ..\Gizwits\gizwits_protocol.c
+..\obj\gizwits_protocol.o: ..\Utils\ringBuffer.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdint.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdio.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdlib.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\string.h
+..\obj\gizwits_protocol.o: ..\Gizwits\gizwits_product.h
+..\obj\gizwits_protocol.o: ..\Gizwits\gizwits_protocol.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdbool.h
+..\obj\gizwits_protocol.o: ..\Utils\common.h
+..\obj\gizwits_protocol.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\ctype.h
+..\obj\gizwits_protocol.o: ..\Utils\dataPointTools.h

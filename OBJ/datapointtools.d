@@ -1,0 +1,9 @@
+..\obj\datapointtools.o: ..\Utils\dataPointTools.c
+..\obj\datapointtools.o: ..\Utils\dataPointTools.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdint.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdio.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdlib.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\string.h
+..\obj\datapointtools.o: ..\Utils\common.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdbool.h
+..\obj\datapointtools.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\ctype.h

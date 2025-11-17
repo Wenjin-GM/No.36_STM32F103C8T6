@@ -1,0 +1,9 @@
+..\obj\ringbuffer.o: ..\Utils\ringbuffer.c
+..\obj\ringbuffer.o: ..\Utils\ringBuffer.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdint.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdio.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdlib.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\string.h
+..\obj\ringbuffer.o: ..\Utils\common.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\stdbool.h
+..\obj\ringbuffer.o: F:\TOOL\HardIDE_Keil\main\Arm\ARM\Version5.06\Bin\..\include\ctype.h
